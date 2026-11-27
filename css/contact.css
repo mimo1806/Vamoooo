@@ -1,0 +1,550 @@
+/* ================================================ */
+/* Début Contact */
+/* ================================================ */
+
+/* Header en couleur foncée */
+header {
+  background-color: var(--bg-section1);
+}
+
+/* Section contact */
+.contact {
+  background-color: var(--bg-section2);
+  padding-top: 130px;
+}
+
+.contact-main {
+  background-color: var(--bg-section2);
+  padding-block: var(--main-padding);
+}
+
+/* Grille deux colonnes : image + formulaire */
+.contact-layout {
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  gap: 50px;
+  align-items: stretch;
+}
+
+/* Colonne image fixe au scroll */
+.contact-image-col {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+/* Image avec bord arrondi */
+.contact-img-wrapper {
+  flex: 1;
+  display: flex;
+  align-items: stretch;
+  border-radius: 25px;
+  overflow: hidden;
+  border: 0.02px solid rgba(128, 128, 128, 0.329);
+  background-color: var(--bg-section1);
+  transition: var(--transition);
+}
+
+/* Survol image : monte et bordure violette */
+.contact-img-wrapper:hover {
+  transform: translateY(-6px);
+  border-color: #7c3aedf1;
+}
+
+.contact-img-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Badges d'info sous l'image */
+.contact-badges {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Un badge (icône + texte) */
+.contact-badge {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background-color: var(--bg-section1);
+  border: 0.02px solid rgba(128, 128, 128, 0.329);
+  border-radius: 20px;
+  padding: 14px 18px;
+  transition: var(--transition);
+  cursor: default;
+}
+
+/* Survol badge */
+.contact-badge:hover {
+  transform: translateY(-3px);
+  border-color: #7c3aedf1;
+  box-shadow: 0 4px 12px rgba(124, 58, 237, 0.15);
+}
+
+/* Icône du badge */
+.badge-icon-wrap {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: var(--gradient);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  font-size: 15px;
+  color: #fff;
+}
+
+.badge-text-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+/* Petite étiquette au dessus */
+.badge-label {
+  font-size: 11px;
+  color: var(--p-color);
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  font-weight: 500;
+}
+
+/* Valeur principale du badge */
+.badge-value {
+  font-size: 13.5px;
+  color: var(--text-color);
+  font-weight: 500;
+}
+
+/* ================================================ */
+/* Carte du formulaire */
+/* ================================================ */
+
+.contact-form-card {
+  background-color: var(--bg-section1);
+  border: 0.02px solid rgba(128, 128, 128, 0.329);
+  border-radius: 25px;
+  padding: 36px;
+  transition: var(--transition);
+  position: relative;
+  overflow: hidden;
+  height: 100%;
+}
+
+/* Ligne dégradée en haut de la carte */
+.contact-form-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: var(--gradient);
+}
+
+.contact-form-card:hover {
+  border-color: #7c3aedf1;
+}
+
+/* Titre du formulaire */
+.form-card-title {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--text-color);
+  margin-bottom: 28px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Icône du titre en dégradé */
+.form-card-title i {
+  background: var(--gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Grille deux colonnes pour les champs */
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+/* Groupe label + champ */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+/* Champ qui prend toute la largeur */
+.form-group.full {
+  grid-column: 1 / -1;
+}
+
+/* Label en majuscule */
+label {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--p-color);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+/* Style commun des champs */
+input,
+select,
+textarea {
+  width: 100%;
+  background-color: var(--bg-card);
+  border: 1px solid rgba(128, 128, 128, 0.25);
+  border-radius: 13px;
+  padding: 12px 15px;
+  font-size: 14px;
+  color: var(--text-color);
+  outline: none;
+  transition: var(--transition);
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+/* Placeholder discret */
+input::placeholder,
+textarea::placeholder {
+  color: rgba(148, 163, 184, 0.4);
+}
+
+/* Bordure violette au survol */
+input:hover,
+select:hover,
+textarea:hover {
+  border-color: rgba(138, 63, 252, 0.35);
+}
+
+/* Bordure et ombre au focus */
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: var(--main-color2);
+  box-shadow: 0 0 0 3px rgba(138, 63, 252, 0.15);
+}
+
+/* Flèche personnalisée dans le select */
+select {
+  cursor: pointer;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%238a3ffc' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+  padding-right: 36px;
+}
+
+select option {
+  background: var(--bg-card);
+  color: var(--text-color);
+}
+
+/* Zone de texte redimensionnable */
+textarea {
+  resize: vertical;
+  min-height: 180px;
+  line-height: 1.6;
+}
+
+/* Bouton envoyer */
+.submit-btn {
+  width: 100%;
+  font-size: 1rem;
+  font-weight: bold;
+  background: var(--gradient);
+  color: var(--text-color);
+  border-radius: 20px;
+  padding: 13px;
+  transition: var(--transition);
+  border: none;
+  margin-top: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.submit-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--box-shadow);
+}
+
+/* Flèche qui glisse à droite au survol */
+.submit-btn i {
+  transition: transform 0.3s ease;
+}
+
+.submit-btn:hover i {
+  transform: translateX(5px);
+}
+
+/* ================================================ */
+/* Validation des champs */
+/* ================================================ */
+
+/* Message d'erreur caché par défaut */
+.field-error {
+  font-size: 11.5px;
+  color: #f87171;
+  margin-top: 3px;
+  display: none;
+}
+
+/* Message d'erreur visible */
+.field-error.visible {
+  display: block;
+}
+
+/* Bordure rouge sur champ invalide */
+input.invalid,
+select.invalid,
+textarea.invalid {
+  border-color: rgba(248, 113, 113, 0.5);
+}
+
+/* ================================================ */
+/* Message de succès après envoi */
+/* ================================================ */
+
+/* Caché par défaut */
+.success-message {
+  display: none;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+/* Affiché après envoi */
+.success-message.visible {
+  display: block;
+}
+
+/* Icône ronde avec animation */
+.success-icon {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: var(--gradient);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 26px;
+  color: #fff;
+  margin: 0 auto 18px;
+  animation: successPop 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+/* Apparition de l'icône */
+@keyframes successPop {
+  from {
+    transform: scale(0);
+    opacity: 0;
+  }
+
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.success-message h3 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--text-color);
+  margin-bottom: 8px;
+}
+
+.success-message p {
+  font-size: 14px;
+  color: var(--p-color);
+}
+
+/* ================================================ */
+/* Section FAQ */
+/* ================================================ */
+
+.faq-section {
+  background-color: var(--bg-section1);
+  padding-bottom: var(--main-padding);
+}
+
+/* Liste des questions */
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* Une question */
+.faq-item {
+  background-color: var(--bg-section2);
+  border: 0.02px solid rgba(128, 128, 128, 0.329);
+  border-radius: 20px;
+  overflow: hidden;
+  transition: var(--transition);
+}
+
+.faq-item:hover {
+  border-color: rgba(124, 58, 237, 0.4);
+}
+
+/* Question ouverte : bordure et ombre */
+.faq-item.open {
+  border-color: #7c3aedf1;
+  box-shadow: 0 4px 20px rgba(124, 58, 237, 0.15);
+}
+
+/* En-tête cliquable */
+.faq-question {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 20px 24px;
+  cursor: pointer;
+  user-select: none;
+}
+
+/* Numéro + texte côte à côte */
+.faq-q-left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+/* Numéro de la question en dégradé */
+.faq-num {
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  background: var(--gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  flex-shrink: 0;
+  width: 22px;
+}
+
+/* Texte de la question */
+.faq-q-text {
+  font-size: 14.5px;
+  font-weight: 600;
+  color: var(--text-color);
+  transition: var(--transition);
+}
+
+/* Texte violet quand ouvert */
+.faq-item.open .faq-q-text {
+  color: #c4b5fd;
+}
+
+/* Bouton + / × */
+.faq-toggle {
+  width: 30px;
+  height: 30px;
+  border-radius: 10px;
+  background-color: var(--bg-card);
+  border: 1px solid rgba(128, 128, 128, 0.25);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: var(--transition);
+  color: var(--p-color);
+  font-size: 13px;
+}
+
+/* Bouton tourne à 45° et devient dégradé */
+.faq-item.open .faq-toggle {
+  background: var(--gradient);
+  border: none;
+  color: #fff;
+  transform: rotate(45deg);
+}
+
+/* Réponse cachée par défaut */
+.faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.3s ease;
+  opacity: 0;
+}
+
+/* Réponse visible quand ouverte */
+.faq-item.open .faq-answer {
+  max-height: 220px;
+  opacity: 1;
+}
+
+/* Texte de la réponse */
+.faq-answer-inner {
+  padding: 14px 24px 20px 60px;
+  font-size: 13.5px;
+  color: var(--p-color);
+  line-height: 1.7;
+  border-top: 1px solid rgba(128, 128, 128, 0.1);
+}
+
+/* ================================================ */
+/* Responsive */
+/* ================================================ */
+
+/* Tablette : une seule colonne */
+@media (max-width: 850px) {
+  .contact-layout {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    align-items: start;
+  }
+
+  /* Image remonte en premier */
+  .contact-image-col {
+    position: static;
+    order: -1;
+    height: auto;
+    display: block;
+  }
+
+  .contact-img-wrapper {
+    flex: none;
+    height: auto;
+    display: block;
+  }
+
+  .contact-img-wrapper img {
+    height: auto;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-form-card {
+    padding: 24px 18px;
+  }
+
+  /* Indentation réduite dans les réponses FAQ */
+  .faq-answer-inner {
+    padding-left: 24px;
+  }
+}
+
+/* Fin Contact */
+/* ================================================ */

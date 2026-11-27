@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="fr">
+<!-- Début Head -->
+
+<head>
+  <!-- Encodage caractères  -->
+  <meta charset="UTF-8" />
+  <!-- Vue mobile -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- Description SEO -->
+  <meta name="description "
+    content="Achetez vos abonnements Netflix, Spotify, ChatGPT et plus à prix réduit en Algérie." />
+  <!-- Mots clés -->
+  <meta name="keywords" content="abonnements Algérie, Netflix Algérie, Spotify Algérie" />
+  <!-- Auteur site -->
+  <meta name="author" content="Vamo" />
+  <!-- logo  -->
+  <link rel="icon" type="image/png" href="../images/logo .png">
+  <!-- Titre page -->
+  <title>Vamo — Contact</title>
+  <!-- fichier principal de style -->
+  <link rel="stylesheet" href="../css/contact.css">
+  <!-- fichier de style header et footer -->
+  <link rel="stylesheet" href="../css/header_footer.css">
+  <!-- polices de Google -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+    rel="stylesheet">
+  <!-- icônes de bibliothèque FontAwesome -->
+  <link rel="stylesheet" href="../css/all.min.css">
+
+</head>
+<!-- Fin Head -->
+
+</head>
+
+<body>
+  <!-- Début Header -->
+  <header id="home">
+    <div class="container">
+      <nav>
+        <div class="logo"><a href="../index.html"><img src="../images/logo.png" alt="logo" loading="lazy"></a></div>
+        <div class="nav-bar">
+          <ul class="links">
+            <li><a href="../index.html">Accueil</a></li>
+            <li><a href="about.html">À propos</a></li>
+            <li><a href="categories.html">Catégories</a></li>
+            <li><a href="offers.html">Offres</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+          </ul>
+          <div class="links nav-right-actions">
+
+            <a href="login.html?mode=signin" class="sign-in">Connexion</a>
+            <a href="login.html?mode=signup" class="sign-up">Inscription</a>
+            <a href="panier.html" class="cart-icon-link">
+              <i class="fa-solid fa-cart-shopping"></i>
+              <span class="cart-badge" style="display: none;">0</span>
+            </a>
+          </div>
+        </div>
+        <div class="toggle-btn">
+          <i class="fa-solid fa-bars"></i>
+        </div>
+      </nav>
+    </div>
+  </header>
+  <!-- Fin Header -->
+  <!-- Debut contact -->
+  <section class="contact">
+    <div class="container">
+      <div class="special-heading">
+        <h3>Contactez Nous</h3>
+        <p>Notre équipe est disponible pour répondre à toutes vos questions.<br>Nous vous répondons sous 24 heures
+          ouvrées.</p>
+      </div>
+    </div>
+  </section>
+  <section class="contact-main">
+    <div class="container">
+      <div class="contact-layout">
+        <div class="contact-image-col">
+          <div class="contact-img-wrapper">
+            <img src="../images/contact.jpg" alt="Vamo Contact" loading="lazy" />
+          </div>
+          <div class="contact-badges">
+            <div class="contact-badge">
+              <div class="badge-icon-wrap"><i class="fa-solid fa-envelope"></i></div>
+              <div class="badge-text-wrap">
+                <span class="badge-label">E-mail</span>
+                <span class="badge-value">vamo@support.dz</span>
+              </div>
+            </div>
+            <div class="contact-badge">
+              <div class="badge-icon-wrap"><i class="fa-solid fa-clock"></i></div>
+              <div class="badge-text-wrap">
+                <span class="badge-label">Délai de réponse</span>
+                <span class="badge-value">Sous 24 heures ouvrées</span>
+              </div>
+            </div>
+            <div class="contact-badge">
+              <div class="badge-icon-wrap"><i class="fa-solid fa-earth-europe"></i></div>
+              <div class="badge-text-wrap">
+                <span class="badge-label">Disponibilité</span>
+                <span class="badge-value">Dim – Jeu, 9h – 18h </span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div>
+          <div class="contact-form-card">
+            <div id="formView">
+              <div class="form-card-title">
+                <i class="fa-solid fa-paper-plane"></i>
+                Envoyez-nous un message
+              </div>
+              <form id="contactForm" novalidate>
+                <div class="form-grid">
+                  <div class="form-group">
+                    <label for="nom">Nom complet</label>
+                    <input type="text" id="nom" placeholder="Ex. Enzo Fournier" />
+                    <span class="field-error" id="nomError">Veuillez entrer votre nom.</span>
+                  </div>
+                  <div class="form-group">
+                    <label for="email">Adresse e-mail</label>
+                    <input type="email" id="email" placeholder="vous@exemple.com" />
+                    <span class="field-error" id="emailError">Adresse e-mail invalide.</span>
+                  </div>
+                  <div class="form-group full">
+                    <label for="sujet">Sujet (optionnel)</label>
+                    <select id="sujet">
+                      <option value="" disabled selected>Sélectionnez un sujet…</option>
+                      <option>Support technique / Signalement de bug</option>
+                      <option>Problème de paiement / Activation</option>
+                      <option>Question avant achat</option>
+                      <option>Partenariat / Affiliation</option>
+                      <option>Autre demande</option>
+                    </select>
+                  </div>
+                  <div class="form-group full">
+                    <label for="message">Message</label>
+                    <textarea id="message" placeholder="Décrivez votre demande avec un maximum de détails…"></textarea>
+                    <span class="field-error" id="messageError">Veuillez saisir un message (min. 10 caractères).</span>
+                  </div>
+                  <div class="form-group full">
+                    <button type="submit" class="submit-btn">
+                      Envoyer le message <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                  </div>
+                </div>
+              </form>
+            </div>
+            <div class="success-message" id="successMessage">
+              <div class="success-icon"><i class="fa-solid fa-check"></i></div>
+              <h3>Message envoyé !</h3>
+              <p>Merci de nous avoir contactés. Notre équipe vous répondra dans les plus brefs délais.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Fin contact -->
+  <!-- Debut FQA -->
+  <section class="faq-section">
+    <div class="container">
+      <div class="special-heading">
+        <h3>Questions fréquentes</h3>
+        <p>Tout ce que vous devez savoir avant de commencer avec Vamo.</p>
+      </div>
+      <div class="faq-list">
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <div class="faq-q-left">
+              <span class="faq-num">01</span>
+              <span class="faq-q-text">Quel est le délai d’activation de mon abonnement ?</span>
+            </div>
+            <div class="faq-toggle"><i class="fa-solid fa-plus"></i></div>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">L’activation de votre abonnement s'effectue dans un délai très rapide, généralement instantané, dès la validation de votre paiement par notre équipe. Un e-mail de confirmation contenant toutes les instructions détaillées et vos identifiants de connexion vous sera envoyé, et vos accès seront également activés directement sur votre espace client Vamo.</div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <div class="faq-q-left">
+              <span class="faq-num">02</span>
+              <span class="faq-q-text">Quelles méthodes de paiement acceptez-vous ?</span>
+            </div>
+            <div class="faq-toggle"><i class="fa-solid fa-plus"></i></div>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">Pour faciliter vos achats en Algérie, nous acceptons plusieurs moyens de paiement sécurisés et locaux : BaridiMob (pour un transfert rapide d'application à application), la Carte Edahabia d'Algérie Poste (paiement direct en ligne), et le virement ou versement CCP traditionnel via bureau de poste. Toutes les transactions sont vérifiées manuellement par nos agents pour assurer une sécurité maximale.</div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <div class="faq-q-left">
+              <span class="faq-num">03</span>
+              <span class="faq-q-text">Mes données et mes comptes sont-ils sécurisés ?</span>
+            </div>
+            <div class="faq-toggle"><i class="fa-solid fa-plus"></i></div>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">Absolument. La sécurité et la confidentialité de nos clients sont nos priorités absolues. Nous utilisons des technologies de cryptage de bout en bout pour protéger vos données personnelles. De plus, les abonnements et comptes premium fournis sont 100% officiels et privatifs, ce qui élimine tout risque de suspension ou de perte de données durant toute la période d'abonnement.</div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <div class="faq-q-left">
+              <span class="faq-num">04</span>
+              <span class="faq-q-text">Puis-je demander un remboursement ?</span>
+            </div>
+            <div class="faq-toggle"><i class="fa-solid fa-plus"></i></div>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">Oui, tout à fait. Chez Vamo, nous offrons une garantie satisfait ou remboursé de 14 jours si le service ou le compte présente un défaut de fonctionnement non résoluble par notre équipe technique. Si vous rencontrez le moindre problème persistant, contactez simplement notre service client qui procédera à une vérification, un échange ou un remboursement complet.</div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <div class="faq-q-left">
+              <span class="faq-num">05</span>
+              <span class="faq-q-text">Puis-je modifier ou annuler mon abonnement ?</span>
+            </div>
+            <div class="faq-toggle"><i class="fa-solid fa-plus"></i></div>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">Oui, tous nos abonnements sont totalement flexibles et sans engagement de durée. Vous pouvez effectuer une mise à niveau vers une offre supérieure (par exemple passer d'une offre standard à premium), changer de forfait ou annuler le renouvellement de votre service à tout moment, en toute simplicité, depuis le tableau de bord de votre compte client.</div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <div class="faq-q-left">
+              <span class="faq-num">06</span>
+              <span class="faq-q-text">Que faire si mes identifiants de compte cessent de fonctionner ?</span>
+            </div>
+            <div class="faq-toggle"><i class="fa-solid fa-plus"></i></div>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">En cas de problème technique ou d'identifiants incorrects, notre équipe support est à votre disposition 7j/7 pour vous aider. Il vous suffit de nous envoyer un message via la page de contact ou d'ouvrir un ticket sur notre plateforme en fournissant votre numéro de commande, et nous vous attribuerons de nouveaux accès ou résoudrons le problème en moins de quelques heures.</div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <div class="faq-q-left">
+              <span class="faq-num">07</span>
+              <span class="faq-q-text">Comment se passe le renouvellement d'un abonnement ?</span>
+            </div>
+            <div class="faq-toggle"><i class="fa-solid fa-plus"></i></div>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">Le renouvellement n'est pas automatique pour éviter les prélèvements surprise. Quelques jours avant la fin de votre période d'abonnement, vous recevrez une notification par e-mail et sur votre compte. Si vous souhaitez continuer à utiliser le service, il vous suffira de valider le paiement du mois suivant pour prolonger votre accès actuel sans interruption de vos préférences et profils.</div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <div class="faq-q-left">
+              <span class="faq-num">08</span>
+              <span class="faq-q-text">Offrez-vous des réductions pour les commandes groupées ou les revendeurs ?</span>
+            </div>
+            <div class="faq-toggle"><i class="fa-solid fa-plus"></i></div>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">Tout à fait ! Nous proposons des tarifs dégressifs très avantageux et un programme de partenariat dédié aux professionnels, aux revendeurs ou pour les achats groupés d'abonnements au sein d'une entreprise ou d'un groupe d'étudiants. N'hésitez pas à nous envoyer une demande détaillée en choisissant le sujet 'Partenariat / Affiliation' dans notre formulaire de contact ci-dessus pour obtenir un devis personnalisé.</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <!-- Fin FQA -->
+  <!-- Début Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-container">
+        <div class="vamo">
+          <img class="logo" src="../images/logo.png" alt="logo" loading="lazy">
+          <p>Votre marketplace de confiance pour les abonnements numériques premium en Algérie. Qualité et rapidité
+            garanties.</p>
+          </div>
+        <div class="navigation">
+          <h6>Navigation</h6>
+          <ul>
+            <li>
+              <p><i class="fa-solid fa-angles-right bold-icon"></i><a href="../index.html">Accueil</a></p>
+            </li>
+            <li>
+              <p><i class="fa-solid fa-angles-right bold-icon"></i><a href="about.html">À propos</a></p>
+            </li>
+            <li>
+              <p><i class="fa-solid fa-angles-right bold-icon"></i><a href="categories.html">Catégories</a></p>
+            </li>
+            <li>
+              <p><i class="fa-solid fa-angles-right bold-icon"></i><a href="offers.html">Offres</a></p>
+            </li>
+            <li>
+              <p><i class="fa-solid fa-angles-right bold-icon"></i><a href="contact.html">Contact</a></p>
+            </li>
+          </ul>
+        </div>
+        <div class="inofs">
+          <h6>Contact</h6>
+          <div>
+            <i class="fa-solid fa-user"></i>
+            <p>Haddadj Manel</p>
+          </div>
+          <div>
+            <i class="fa-solid fa-clock"></i>
+            <p>Horaires de service : Dimanche – Jeudi, 9h – 18h</p>
+          </div>
+          <div>
+            <i class="fa-solid fa-phone-volume"></i>
+            <p>+213 123456789</p>
+          </div>
+          <div>
+            <i class="fa-solid fa-envelope"></i>
+            <p>vamo@support.dz</p>
+          </div>
+        </div>
+        <div class="policies">
+          <h6>Légal</h6>
+          <ul>
+            <li>
+              <p><i class="fa-solid fa-angles-right bold-icon"></i><a href="conditions.html">Conditions
+                  d'utilisation</a></p>
+            </li>
+            <li>
+              <p><i class="fa-solid fa-angles-right bold-icon"></i><a href="privacy.html">Politique de
+                  confidentialité</a></p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <p>© 2026 <span>Vamo</span> — Tous droits réservés.</p>
+  </footer>
+  <!-- Fin Footer -->
+  <!-- Début Scripts -->
+    
+    <script src="../JavaScript/data.js"></script>
+    <script src="../JavaScript/langage.js"></script>
+  <script src="../JavaScript/main.js"></script>
+  <!-- Fin Scripts -->
+</body>
+
+</html>

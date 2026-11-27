@@ -1,0 +1,33 @@
+# Dépendances Node.js
+node_modules/
+
+# Fichier de configuration sensible — NE JAMAIS COMMITTER
+.env
+
+# Base de données SQLite locale
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+logs/
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Éditeurs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Builds
+dist/
+build/
+
+# Archives
+*.zip
+*.tar.gz
