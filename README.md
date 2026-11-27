@@ -1,6 +1,6 @@
 <div align="center">
 
-# ⚡ NEXVIA
+# ⚡ VAMO
 
 ### La nouvelle génération des marketplaces d’abonnements numériques en Algérie
 
@@ -22,21 +22,21 @@
 
 # ✨ Présentation
 
-Nexvia est une plateforme e-commerce moderne spécialisée dans la vente d’abonnements numériques et de services en ligne.
+Vamo est une plateforme e-commerce moderne spécialisée dans la vente d’abonnements numériques et de services en ligne.
 
 Le projet combine une interface sombre premium, des animations fluides, un catalogue dynamique et une expérience utilisateur inspirée des plateformes SaaS modernes.
 
-Contrairement à un simple projet statique, Nexvia intègre un système d’authentification, des sessions par token, un rendu dynamique des produits, un panier interactif et une gestion persistante des utilisateurs.
+Contrairement à un simple projet statique, Vamo intègre un système d’authentification, des sessions par token, un rendu dynamique des produits, un panier interactif et une gestion persistante des utilisateurs.
 
 Le design s’inspire d’interfaces modernes comme Stripe, Framer, Vercel ou Linear tout en gardant une identité visuelle adaptée au marché algérien.
 
 ---
 
-# 🌌 Pourquoi Nexvia ?
+# 🌌 Pourquoi Vamo ?
 
 La majorité des marketplaces d’abonnements numériques possèdent des interfaces anciennes, surchargées ou peu cohérentes.
 
-Nexvia a été imaginé avec une vision différente :
+Vamo a été imaginé avec une vision différente :
 
 * Une interface futuriste et immersive
 * Une identité visuelle premium
@@ -68,7 +68,7 @@ L’objectif est de rendre les abonnements numériques plus modernes, accessible
 # 🏗️ Architecture du projet
 
 ```bash
-📁 NEXVIA/
+📁 VAMO/
 │
 ├── 📁 backend/                     # Backend API et gestion des utilisateurs
 │
@@ -95,7 +95,7 @@ L’objectif est de rendre les abonnements numériques plus modernes, accessible
 │   └── 📄 translation.json         # Contenu multilingue du site
 │
 ├── 📁 pages/                       # Pages secondaires du site
-│   ├── 📄 about.html               # Présentation du projet Nexvia
+│   ├── 📄 about.html               # Présentation du projet Vamo
 │   ├── 📄 categories.html          # Catalogue avec filtrage par catégories
 │   ├── 📄 conditions.html          # Conditions générales d’utilisation
 │   ├── 📄 contact.html             # Contact utilisateur et FAQ
@@ -141,7 +141,7 @@ L’interface conserve la même cohérence visuelle sur tous les appareils.
 
 # ⚡ Performance & Optimisation
 
-Nexvia a été développé avec une approche légère et performante.
+Vamo a été développé avec une approche légère et performante.
 
 * Aucun framework lourd
 * Chargement rapide
@@ -164,40 +164,29 @@ Mot de passe   : admin123
 ---
 
 
-# 👥 Équipe
+# 👥 Créatrice
 
-| Membre | Rôle | Groupe |
-|:--------|:--------|:-----:|
-| GUELLIL Aissa | Développeur | 2 |
-| MEZRAG Amayas | Développeur | 10 |
-| AHMED ZAID Aya | Développeuse | 7 |
-| BOUCELLAM Sabrina | Développeuse | 10 |
-| AMROUNI Nabil | Développeur | 10 |
+| Membre | Rôle |
+|:--------|:--------|
+| Haddadj Manel | Développeuse & Créatrice du projet |
 
 ---
 
 
-# 🎓 Cadre académique
+# 👤 Auteure
 
-Ce projet a été réalisé dans le cadre du module :
+**Haddadj Manel**
 
-### Développement d'Applications Web
-
-🏛️ **Université Mouloud Mammeri de Tizi Ouzou (UMMTO)**
-
-📅 **Année universitaire : 2025 / 2026**
-
-👩‍🏫 **Enseignante : Madame Bousnina**
-
-Le projet **Nexvia** a été conçu comme projet académique afin d'appliquer les concepts du développement web moderne, de l'UX/UI, de la gestion des données dynamiques et de l'architecture des applications web.
+Le projet **Vamo** a été conçu et développé par Haddadj Manel afin de mettre en pratique le développement web moderne, l'UX/UI, la gestion des données dynamiques et l'architecture des applications web.
 
 ---
 
 <div align="center">
 
-## ⚡ NEXVIA
+## ⚡ VAMO
 
 
-© 2026 Nexvia — Tous droits réservés.
+© 2026 Vamo — Tous droits réservés.
 
 </div>
+
